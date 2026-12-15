@@ -6,27 +6,27 @@ class AwsSsoProfileSync < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/LanceSandino/aws-sso-profile-sync/releases/download/v2.1.2/aws-sso-profile-sync_2.1.2_darwin_arm64.tar.gz"
-      sha256 "b05759da5dc608bb278113aa07e0bd61365dab35895e1ff15de53fe3326efc87"
+      url "https://github.com/LanceSandino/aws-sso-profile-sync/releases/download/v2.1.3/aws-sso-profile-sync_2.1.3_darwin_arm64.tar.gz"
+      sha256 "f1ab3ef9f3961e707a8c7622d5b3ee3d673d4fa65f1248532e85ce12c1f4551d"
     end
     on_intel do
-      url "https://github.com/LanceSandino/aws-sso-profile-sync/releases/download/v2.1.2/aws-sso-profile-sync_2.1.2_darwin_amd64.tar.gz"
-      sha256 "ba5732d328f7f00164e6b3526fa10773d61306d269dd79ab284442b15e18ad43"
+      url "https://github.com/LanceSandino/aws-sso-profile-sync/releases/download/v2.1.3/aws-sso-profile-sync_2.1.3_darwin_amd64.tar.gz"
+      sha256 "3d01f83c57669e16def400e431bd86535610a95ce40488c890f1ab68afbed554"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/LanceSandino/aws-sso-profile-sync/releases/download/v2.1.2/aws-sso-profile-sync_2.1.2_linux_arm64.tar.gz"
-      sha256 "da5eea458a21972b10bf152b0c82706466823c218275e62280b31f8e39f36c62"
+      url "https://github.com/LanceSandino/aws-sso-profile-sync/releases/download/v2.1.3/aws-sso-profile-sync_2.1.3_linux_arm64.tar.gz"
+      sha256 "877d5ecb6005a83dd2e661e6a35e6eb2960a311cbe25da8ec56c5aedc96852c2"
     end
     on_intel do
-      url "https://github.com/LanceSandino/aws-sso-profile-sync/releases/download/v2.1.2/aws-sso-profile-sync_2.1.2_linux_amd64.tar.gz"
-      sha256 "579dfc5f4143b5f5518aac30421f9baf5f81c85f85b4e006ff29afab047c0c02"
+      url "https://github.com/LanceSandino/aws-sso-profile-sync/releases/download/v2.1.3/aws-sso-profile-sync_2.1.3_linux_amd64.tar.gz"
+      sha256 "61c2199bf86835c0a33365bec0c6839587a83121ac3662765bc59b70dcd24e86"
     end
   end
 
-  version "2.1.2" if version.to_s != "2.1.2"
+  version "2.1.3" if version.to_s != "2.1.3"
 
   def install
     bin.install "aws-sso-profile-sync"
